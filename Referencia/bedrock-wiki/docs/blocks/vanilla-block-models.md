@@ -1,0 +1,35 @@
+---
+title: Vanilla Block Models
+description: Block models that are built into the game for use with custom blocks.
+category: Documentation
+tags:
+    - beginner
+related:
+    - /blocks/block-models
+license: true
+mentions:
+    - QuazChick
+---
+
+Although custom blocks are unable to make use of vanilla [block shapes](/blocks/block-shapes), Mojang provides several `minecraft` namespaced models that replicate their look!
+
+## Applying Vanilla Models
+
+Vanilla block models are applied in the same way as [custom block models](/blocks/block-models), using the [geometry](/blocks/block-components#geometry) component, with textures defined in [material instances](/blocks/block-components#material-instances):
+
+<CodeHeader breadcrumbs="minecraft:block/components" />
+
+```json
+"minecraft:geometry": "minecraft:geometry.full_block",
+"minecraft:material_instances": {
+    "*": {
+        "texture": "cobblestone"
+    }
+}
+```
+
+## List of Vanilla Models
+
+_This documentation is up to date as of release 1.26.60._
+
+<Table data="models.json" />

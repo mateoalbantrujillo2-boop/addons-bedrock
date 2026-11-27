@@ -1,0 +1,8 @@
+pack.name=Wiki Resource Pack
+pack.description=A Ghostly Guide
+
+entity.wiki:ghost.name=Ghost
+item.spawn_egg.entity.wiki:ghost.name=Ghost
+
+item.wiki:ectoplasm=Ectoplasm
+tile.wiki:ectoplasm_block.name=Ectoplasm Block

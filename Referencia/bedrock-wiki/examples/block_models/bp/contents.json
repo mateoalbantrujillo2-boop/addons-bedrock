@@ -1,0 +1,13 @@
+{
+    "content": [
+        {
+            "path": "blocks/paper_bag.json"
+        },
+        {
+            "path": "manifest.json"
+        },
+        {
+            "path": "pack_icon.png"
+        }
+    ]
+}

@@ -1,0 +1,31 @@
+{
+    "format_version": 3,
+    "header": {
+        "name": "Block Models Example",
+        "description": "An add-on that demonstrates custom block models. Example from wiki.bedrock.dev!",
+        "uuid": "1a5ddc78-cda1-4eb6-b3a4-c7cbcdf8175f",
+        "version": "1.2.3",
+        "min_engine_version": "1.26.60",
+        "pack_scope": "world"
+    },
+    "metadata": {
+        "authors": ["Bedrock-OSS", "QuazChick"],
+        "license": "MIT",
+        "product_type": "addon",
+        "url": "https://wiki.bedrock.dev/blocks/block-models"
+    },
+    "modules": [
+        {
+            "type": "resources",
+            "uuid": "526369d0-f052-4c4a-8471-f33caeb9bfdc",
+            "version": "1.2.3"
+        }
+    ],
+    "dependencies": [
+        {
+            "uuid": "157204d0-3cb8-49f9-a6c4-358a8d3581a9",
+            "version": "1.2.3"
+        }
+    ],
+    "capabilities": ["pbr"]
+}

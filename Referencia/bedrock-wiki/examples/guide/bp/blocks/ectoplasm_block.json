@@ -1,0 +1,25 @@
+{
+    "format_version": "1.26.60",
+    "minecraft:block": {
+        "description": {
+            "identifier": "wiki:ectoplasm_block",
+            "menu_category": {
+                "category": "construction"
+            }
+        },
+        "components": {
+            "minecraft:friction": 0.7, // Slow entities down
+            "minecraft:map_color": "#B5C6C6",
+            "minecraft:geometry": "minecraft:geometry.full_block",
+            "minecraft:material_instances": {
+                "*": {
+                    "texture": "wiki:ectoplasm_block",
+                    "render_method": "blend"
+                }
+            },
+            "minecraft:sound": {
+                "sound": "honey_block"
+            }
+        }
+    }
+}
