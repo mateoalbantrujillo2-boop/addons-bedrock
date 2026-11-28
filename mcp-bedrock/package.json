@@ -1,0 +1,18 @@
+{
+  "name": "mcp-bedrock-local",
+  "version": "1.0.0",
+  "description": "Local stdio MCP server for Minecraft Bedrock JSON UI & Script API docs, vanilla UI lookup, and deterministic validation",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node test/run-tests.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "zod": "^3.25.0"
+  }
+}
