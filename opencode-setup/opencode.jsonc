@@ -1,0 +1,31 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  // Fija el proveedor oficial DeepSeek en OpenRouter para mantener el Prompt Cache caliente
+  // entre llamadas y entre subagentes desechables (Input $0.15/M, Cache Read $0.003/M, Output $0.60/M).
+  "providers": {
+    "openrouter": {
+      "models": {
+        "deepseek/deepseek-v4.1-flash-1017": {
+          "body": {
+            "provider": {
+              "order": ["deepseek"],
+              "allow_fallbacks": false
+            }
+          }
+        }
+      }
+    }
+  },
+  // Bloquea al agente primario ("build") la lectura directa de Referencia/ y las búsquedas globales,
+  // obligándolo a delegar en json-ui-expert y docs-searcher (que conservan sus propios permisos).
+  // Si usas otro agente primario distinto a "build", cambia la clave "build" por el nombre de tu agente.
+  "agents": {
+    "build": {
+      "permissions": [
+        { "action": "read", "resource": "Referencia/**", "effect": "deny" },
+        { "action": "glob", "resource": "*", "effect": "deny" },
+        { "action": "grep", "resource": "*", "effect": "deny" }
+      ]
+    }
+  }
+}
