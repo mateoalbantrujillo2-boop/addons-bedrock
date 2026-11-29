@@ -8,7 +8,7 @@ Properties used to define UI animations referenced by `anims` in [Control](../Pr
 
 **Default Value:** Not specified.
 
-**Description:** Possible values: `alpha`, `clip`, `color`, `flip_book`, `offset`, `size`, `uv`, `wait`, `aseprite_flip_book`. Note: `aseprite_flip_book` animations use Aseprite flipbook metadata.
+**Description:** Possible values: `alpha`, `clip`, `color`, `flip_book`, `offset`, `size`, `uv`, `wait`, `aseprite_flip_book`. For `aseprite_flip_book`, see [Aseprite Animations](../../Tutorials/aseprite_animations.md).
 
 ## duration
 
@@ -157,3 +157,4 @@ Properties used to define UI animations referenced by `anims` in [Control](../Pr
 ## Related Documentation
 
 - [Control](../Properties/control.md)
+- [Aseprite Animations](../../Tutorials/aseprite_animations.md)

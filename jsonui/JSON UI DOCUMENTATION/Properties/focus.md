@@ -177,3 +177,25 @@
 **Default Value:** Not specified.
 
 **Description:** Identifier (`focus_identifier`) of the focusable child control of `other_focus_container_name` that receives focus.
+
+### Example: Using `focus_container_custom_up`
+
+**File:** `RP/ui/example_file.json`
+
+```json
+{
+  "other_panel": {
+    "type": "panel",
+    "focus_container": true,
+    "controls": []
+  },
+  "input_panel": {
+    "type": "input_panel",
+    "focus_container_custom_up": [
+      {
+        "other_focus_container_name": "other_panel" // name of the object that will receive focus when the focus of this container ends on `button.menu_up`
+      }
+    ]
+  }
+}
+```
