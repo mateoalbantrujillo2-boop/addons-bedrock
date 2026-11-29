@@ -65,3 +65,9 @@ Complete reference for Minecraft Bedrock JSON UI (excluding Legacy properties an
 ## Item ID Aux
 
 - [Item ID Aux](<./Item ID Aux/item_id_aux.md>) — `#item_id_aux` examples and `Aux = ID * 65536` calculation formula.
+
+## Related Sections
+
+- [JSON UI Documentation Hub](../INDEX.md)
+- [General JSON UI Guides](../General/INDEX.md)
+- [Tutorials](../Tutorials/INDEX.md)

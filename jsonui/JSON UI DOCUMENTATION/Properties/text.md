@@ -48,6 +48,34 @@
 
 **Description:** Array of names of the controls to notify when text gets or loses ellipses.
 
+### Example: Using `notify_on_ellipses`
+
+Mostly used with hardcoded texts.
+
+**File:** `RP/ui/example_file.json`
+
+```json
+{
+  "label": {
+    "type": "label",
+    "notify_on_ellipses": [
+      "my_button"
+    ]
+  },
+
+  "my_button": {
+    "type": "button",
+    "bindings": [
+      {
+        "binding_type": "view",
+        "source_property_name": "#using_ellipses",
+        "target_property_name": "#visible"
+      }
+    ]
+  }
+}
+```
+
 ## enable_profanity_filter
 
 **Type:** `boolean`
