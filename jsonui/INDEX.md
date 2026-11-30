@@ -2,6 +2,8 @@
 
 Complete, modular, non-legacy documentation for Minecraft Bedrock JSON UI.
 
+- **Single-file version (All-in-One):** [JSON_UI_ALL_IN_ONE.md](./JSON_UI_ALL_IN_ONE.md) — Complete Reference + General Guides + Tutorials combined in one clean, table-free file (`~50.1k` BPE tokens).
+
 ## 1. Reference (`JSON UI DOCUMENTATION/`)
 
 Exact reference of all active JSON UI element types, properties, property bag keys, animations, global variables, hardcoded IDs/collections/bindings, settings controls, and item aux values.
